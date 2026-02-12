@@ -1,0 +1,12 @@
+confluent-kafka
+websocket-client
+pandas
+duckdb
+pyarrow
+clickhouse-connect
+lightgbm
+xgboost
+joblib
+fastapi
+uvicorn[standard]
+scikit-learn

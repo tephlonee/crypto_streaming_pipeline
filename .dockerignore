@@ -1,0 +1,14 @@
+venv/
+env/
+.venv/
+__pycache__/
+.git/
+.gitignore
+*.pyc
+clickhouse_data/
+dashboard/node_modules/
+docker-compose.yml
+Dockerfile
+api/Dockerfile
+airflow/Dockerfile
+data/
